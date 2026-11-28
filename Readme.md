@@ -4,7 +4,7 @@ A small, private household ledger for a machine you control. It is Python 3 and 
 
 This repository is a fork of Naveen4798's household-finance prototype. The earlier `Demo.py` / `Updated_Demo.py` scripts and the previous readme described a large container platform (cameras, Ecobee, Pi-hole analytics, Immich, email parsing, a web UI). Those integrations are **not implemented**. What is here is the ledger MVP, plus a few local reminder tables and an optional Docker Compose file that does not start unless you ask it to.
 
-There is no `LICENSE` file in this fork. Adding one is the original author's decision. Do not assume the MIT notice from the old readme still applies.
+HomeBase is MIT licensed. See [LICENSE](LICENSE). Copyright (c) 2026 Naveen and John Hunter (HomeBase contributors). How to help is in [CONTRIBUTING.md](CONTRIBUTING.md). Report security problems in private, as [SECURITY.md](SECURITY.md) describes. The later plan is in [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## What it does
 
@@ -189,3 +189,9 @@ tests/             pytest
 ```
 
 `Demo.py` and `Updated_Demo.py` were removed. The useful part of the v4 journal note (the Sam's Club receipt did not balance) is fixed in `homebase/ledger.py` by posting the gap explicitly. The note's approach of hiding the gap inside Groceries was not kept, and its `assert` was replaced with `LedgerImbalanceError`.
+
+## License
+
+HomeBase is released under the MIT License. The license text is in [LICENSE](LICENSE).
+
+Copyright (c) 2026 Naveen and John Hunter (HomeBase contributors).

@@ -1,0 +1,13 @@
+# Default owner. John Hunter reviews everything unless a later line says otherwise.
+* @adept3
+
+# Security-sensitive paths. Leave these commented until Naveen4798 is a
+# collaborator on this repository. GitHub ignores owners who are not collaborators.
+# /homebase/backup.py @Naveen4798
+# /homebase/db.py @Naveen4798
+# /homebase/compose.py @Naveen4798
+# /homebase/ledger.py @Naveen4798
+# /homebase/util.py @Naveen4798
+# /.env.example @Naveen4798
+# /docs/backups.md @Naveen4798
+# /SECURITY.md @Naveen4798

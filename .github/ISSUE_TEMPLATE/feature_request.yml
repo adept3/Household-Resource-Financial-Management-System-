@@ -1,0 +1,41 @@
+name: Feature request
+description: Suggest a small change that fits the roadmap.
+title: "Feature: "
+labels:
+  - help wanted
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read docs/ROADMAP.md first.
+        A feature that needs a public website or a paid cloud service is probably out of scope.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: One household task, in plain English.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should HomeBase do?
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: How heavy is this on an 8 GB computer?
+      options:
+        - It stays in the Python program.
+        - It needs an optional tool that can stay off.
+        - I am not sure.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I did not include real financial data or secrets.
+          required: true
