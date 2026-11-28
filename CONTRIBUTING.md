@@ -103,6 +103,8 @@ A good first issue is a small task with clear steps. It does not change money ma
 
 Look for the label `good first issue`. Read the acceptance criteria. Ask questions in the issue if a step is unclear.
 
+The first ten tasks are written in [docs/starter-issues](docs/starter-issues/README.md). File them as GitHub issues after Issues is turned on for this repository. Until then, comment on the contributor pull request if you want to start one.
+
 Comment on the issue before you start, so two people do not do the same work. We do not assign issues until we know your GitHub name.
 
 ## Docs style guide
