@@ -1,0 +1,40 @@
+name: Bug report
+description: Something in HomeBase does not work as documented.
+title: "Bug: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Use short sentences.
+        Do not paste real bank files, passwords, or a real ledger.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you see?
+      placeholder: I ran python -m homebase demo. The program stopped with this error.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: version
+    attributes:
+      label: Your setup
+      description: Python version, operating system, and the git commit if you know it.
+      placeholder: Python 3.12, Ubuntu 24.04
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I did not include real financial data or secrets.
+          required: true
+        - label: This is not a security vulnerability. (If it is, use SECURITY.md instead.)
+          required: true
