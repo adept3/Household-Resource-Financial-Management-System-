@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security report
+    url: https://github.com/adept3/Household-Resource-Financial-Management-System-/security/advisories/new
+    about: Report a vulnerability in private. Read SECURITY.md. Do not open a public issue.
